@@ -65,7 +65,8 @@ pipeline {
                 '''
             }
         }
-/*
+
+        /*
         // 4. Trivy Docker Image Scan
         stage('Trivy Docker Image Scan') {
             steps {
@@ -80,7 +81,8 @@ pipeline {
                 '''
             }
         }
-*/
+        */
+
         // 5. DockerHub Login
         stage('DockerHub Login') {
             steps {
@@ -158,8 +160,10 @@ pipeline {
                 '''
             }
         }
+        */
     }
-*/
+    
+
     post {
 
         // Always execute
