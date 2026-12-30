@@ -1,4 +1,5 @@
 
+
 pipeline {
     agent any
 
@@ -14,10 +15,10 @@ pipeline {
         DOCKERHUB_REPO = 'muralikallem/front-backend'
 
         // AWS ECR
-        AWS_REGION = 'us-east-1'
-        AWS_ACCOUNT_ID = '504475775064'
+        AWS_REGION = 'ap-south-1'
+        AWS_ACCOUNT_ID = '600138214497'
        // ECR_REPO = 'devops25/backend-java'
-       // ECR_REGISTRY = '504475775064.dkr.ecr.us-east-1.amazonaws.com'
+       // ECR_REGISTRY = '504475775064.dkr.ecr.ap-south-1.amazonaws.com'
 
         // Docker Image
         DOCKER_IMAGE = 'java-spring'
